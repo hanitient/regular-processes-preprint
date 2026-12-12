@@ -2,7 +2,7 @@
 
 Shining Zang · Preprint, version 1 (2026)
 
-[Read the paper (PDF)](./paper.pdf)
+[Read the paper (PDF)](./Regular_Expressions_as_a_fragment_of_Regular_Processes.pdf)
 
 This paper characterizes which finite charts are expressible by regular expressions up to bisimilarity, using star recursive specifications.
 
