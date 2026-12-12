@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "Please cite the preprint under preferred-citation."
+title: "Regular Expressions as a fragment of Regular Processes"
+authors:
+  - family-names: Zang
+    given-names: Shining
+version: "1"
+preferred-citation:
+  type: unpublished
+  title: "Regular Expressions as a fragment of Regular Processes"
+  authors:
+    - family-names: Zang
+      given-names: Shining
+  year: 2026
+  version: "1"
+  notes: "Preprint, version 1."
+  url: "https://github.com/hanitient/regular-processes-preprint/releases/tag/v1"
